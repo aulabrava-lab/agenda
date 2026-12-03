@@ -197,6 +197,20 @@
    "source": "Ayuntamiento de San Pedro del Pinatar, «Pueblo de la Navidad» (12/11/2026)"
   },
   {
+   "town": "San Javier",
+   "title": "Visita guiada gratuita en barco por el Mar Menor",
+   "start": "2026-12-04",
+   "end": "2026-12-04",
+   "time": "12:00",
+   "place": "Embarcadero frente al restaurante Miramar, Santiago de la Ribera",
+   "price": "Gratis, con reserva previa",
+   "free": true,
+   "family": false,
+   "desc": "Duración aprox. 1 h 30 (según la primera salida). Plazas limitadas (100): reserva en la Oficina de Turismo, 968 573 700 ext. 5126 o turismo@sanjavier.es. Puede cambiar si el tiempo no acompaña.",
+   "url": "https://turismo.sanjavier.es/visitas-guiadas-gratuitas-barco-mar-menor/",
+   "source": "Turismo San Javier"
+  },
+  {
    "town": "San Pedro del Pinatar",
    "title": "Gran encendido del alumbrado con Salva Ortega",
    "start": "2026-12-04",
