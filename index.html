@@ -1,136 +1,302 @@
 <!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
+<html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Agenda Mar Menor · Aulabrava</title>
-<meta name="description" content="Qué hacer cerca de San Javier (50 km): actividades por día, con horarios, precios y enlace a la fuente oficial.">
+<meta name="description" content="Actividades en San Javier y alrededores (50 km): fiestas, cultura, deporte y familia. Solo fuentes oficiales.">
 <style>
-:root{--bg:#0f1b2d;--card:#172844;--card2:#1d3256;--tx:#eef3fb;--mut:#9fb2cf;--acc:#ff8a3d;--ok:#4cd39b;--pay:#ffd166;--line:#2a4270}
-*{box-sizing:border-box}
-body{margin:0;font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx)}
-header{padding:20px 16px 8px;max-width:900px;margin:auto}
-h1{font-size:1.5rem;margin:0 0 4px}
-.sub{color:var(--mut);font-size:.9rem;margin:0}
-.stamp{display:inline-block;margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.8rem;color:var(--mut)}
-.filters{position:static;top:0;z-index:5;background:rgba(15,27,45,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 16px}
-.fin{max-width:900px;margin:auto;display:grid;gap:8px}
-.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.lab{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);width:56px}
-button.chip,select,input[type=date]{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font:inherit;font-size:.85rem;cursor:pointer}
-button.chip.on{background:var(--acc);border-color:var(--acc);color:#1a1000;font-weight:600}
-select,input[type=date]{border-radius:10px}
-main{max-width:900px;margin:auto;padding:8px 16px 40px}
-h2.day{font-size:1rem;margin:22px 0 8px;color:var(--acc);text-transform:capitalize;border-bottom:1px solid var(--line);padding-bottom:4px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:8px 0}
-.top{display:flex;gap:10px;justify-content:space-between;align-items:flex-start}
-.t{font-weight:600}
-.time{white-space:nowrap;font-weight:700;color:var(--acc)}
-.meta{color:var(--mut);font-size:.85rem;margin-top:4px}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.tag{font-size:.72rem;border-radius:999px;padding:2px 9px;background:var(--card2);border:1px solid var(--line)}
-.tag.free{color:var(--ok);border-color:var(--ok)}.tag.pay{color:var(--pay);border-color:var(--pay)}.tag.fam{color:#8ec5ff;border-color:#8ec5ff}
-.d{font-size:.88rem;margin-top:6px}
-.src{font-size:.82rem;margin-top:8px}
-a{color:#8ec5ff}
-.empty{padding:30px 0;color:var(--mut);text-align:center}
-.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:.85rem;color:var(--mut);margin-top:24px}
-.note b{color:var(--tx)}
-footer{max-width:900px;margin:auto;padding:0 16px 40px;color:var(--mut);font-size:.8rem}
-@media(min-width:760px){.filters{position:sticky}}</style>
-</head>
+:root{--bg:#f4f6fa;--card:#fff;--ink:#14213d;--mut:#5b6785;--line:#e1e6ef;--acc:#e8590c;--acc2:#0b5cad;--ok:#17803d;--okbg:#e3f5e9;--pay:#9a3412;--paybg:#ffedd5;--famb:#e0edff;--fam:#0b4ea2;--hd:#0f2747}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1526;--card:#16213a;--ink:#eef2fb;--mut:#9fb0d0;--line:#26365a;--acc:#ff8a3d;--acc2:#7ab8ff;--ok:#5fd68a;--okbg:#12342a;--pay:#ffb27a;--paybg:#3b2415;--famb:#17304f;--fam:#8cc4ff;--hd:#0a1730}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:84px}
+header{background:var(--hd);color:#fff;padding:22px 16px 18px}
+.wrap{max-width:860px;margin:0 auto}
+h1{margin:0;font-size:1.65rem;letter-spacing:-.02em}
+header p{margin:6px 0 10px;color:#c5d3ee;font-size:.95rem}
+.stamp{display:inline-block;background:rgba(255,255,255,.12);border-radius:99px;padding:4px 12px;font-size:.78rem;color:#dbe6fb}
+.panel{padding:14px 16px 4px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.btn,.chip{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 15px;cursor:pointer;min-height:40px}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.quick .chip{font-weight:600}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-bottom:6px}
+.filters select,.filters input{font:inherit;width:100%;min-height:42px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:8px 12px}
+.famrow{display:flex;gap:8px;margin:2px 0 10px;flex-wrap:wrap}
+.strip{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0}
+.days{display:flex;gap:6px;overflow-x:auto;padding:2px 16px 4px;scrollbar-width:thin}
+.dc{flex:0 0 auto;width:58px;text-align:center;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:6px 0 7px;cursor:pointer;font:inherit;color:var(--ink)}
+.dc small{display:block;font-size:.68rem;text-transform:uppercase;color:var(--mut);letter-spacing:.04em}
+.dc b{display:block;font-size:1.2rem;line-height:1.15}
+.dc i{display:block;font-style:normal;font-size:.68rem;color:var(--mut)}
+.dc.on{background:var(--acc);border-color:var(--acc);color:#fff}.dc.on small,.dc.on i{color:#ffe6d5}
+.dc.we{border-color:var(--acc2)}.dc.zero{opacity:.55}
+.hint{font-size:.8rem;color:var(--mut);padding:4px 16px 0}
+main{padding:6px 16px 20px}
+.count{color:var(--mut);font-size:.9rem;margin:10px 0 0}
+h2.day{margin:22px 0 8px;font-size:1.05rem;text-transform:capitalize;display:flex;align-items:center;gap:8px}
+h2.day:before{content:"";width:5px;height:1.1em;border-radius:3px;background:var(--acc)}
+h2.day span{font-weight:400;color:var(--mut);font-size:.85rem;text-transform:none}
+.ev{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 8px}
+.tcol{flex:0 0 62px}.tm{font-weight:700;color:var(--acc);font-size:1.02rem;font-variant-numeric:tabular-nums}
+.tm.no{color:var(--mut);font-weight:400;font-size:.8rem}
+.bd{min-width:0;flex:1}
+.bd h3{margin:0 0 2px;font-size:1rem;line-height:1.3}
+.pl,.pr,.rg{font-size:.88rem;color:var(--mut)}
+.ds{font-size:.88rem;margin:4px 0 0}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.tag{font-size:.72rem;padding:2px 9px;border-radius:99px;border:1px solid var(--line);color:var(--mut)}
+.tag.free{background:var(--okbg);color:var(--ok);border-color:transparent;font-weight:600}
+.tag.pay{background:var(--paybg);color:var(--pay);border-color:transparent;font-weight:600}
+.tag.fam{background:var(--famb);color:var(--fam);border-color:transparent}
+.tag.town{color:var(--ink)}
+.src{font-size:.78rem;margin-top:6px}.src a{color:var(--acc2)}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--mut);margin:0 0 8px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.bar .wrap{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.bar .tx{font-size:.88rem;color:var(--mut);line-height:1.25}.bar .tx b{color:var(--ink)}
+.pdf{background:var(--acc);color:#fff;border:0;border-radius:14px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;white-space:nowrap}
+.pdf:disabled{opacity:.6}
+footer{max-width:860px;margin:0 auto;padding:6px 16px 24px;color:var(--mut);font-size:.78rem}
+a{color:inherit}
+header{padding:14px 16px 12px}h1{font-size:1.45rem}header p{margin:4px 0 8px;font-size:.88rem}
+.quick{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-bottom:10px}.quick .chip{flex:0 0 auto}
+.panel{padding-top:10px}
+.towns{display:flex;gap:6px;overflow-x:auto;padding:6px 16px 2px;scrollbar-width:thin}
+.tw{flex:0 0 auto;display:flex;align-items:center;gap:6px;border:1.5px solid var(--c);background:var(--card);color:var(--ink);border-radius:99px;padding:5px 12px;font:inherit;font-size:.85rem;cursor:pointer;min-height:34px}
+.tw i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.tw.on{background:var(--c);color:#fff}.tw.on i{background:#fff}
+.tools2{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 6px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--card)}
+.seg button{font:inherit;border:0;background:none;color:var(--ink);padding:8px 14px;cursor:pointer}
+.seg button.on{background:var(--hd);color:#fff;font-weight:600}
+.ev{border-left:6px solid var(--c,#888)}
+.top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:3px}
+.tp{display:inline-block;background:var(--c);color:#fff;border-radius:6px;padding:1px 8px;font-size:.72rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
+.pl{font-size:.95rem;color:var(--ink);font-weight:600;margin-top:2px}
+h2.town{margin:22px 0 8px;font-size:1.05rem;display:flex;align-items:center;gap:8px}
+h2.town:before{display:none}h2.town .tp{font-size:.9rem;padding:3px 12px}
+.dt{font-size:.8rem;color:var(--mut);font-weight:600;text-transform:capitalize}
+@media(max-width:600px){header p{display:none}.hint{display:none}body{padding-bottom:92px}.bar .tx{font-size:.8rem}}
+@media print{.strip,.panel,.bar,header p,.stamp{display:none}body{padding:0;background:#fff;color:#000}.ev{break-inside:avoid}}
+</style></head>
 <body>
-<header>
-<h1>Agenda Mar Menor</h1>
-<p class="sub">Actividades desde hoy en San Javier, San Pedro del Pinatar, Los Alcázares, Torre Pacheco y alrededores (hasta 50 km). Solo fuentes oficiales, con enlace en cada entrada.</p>
-<span class="stamp" id="stamp">Cargando…</span>
-</header>
-<div class="filters"><div class="fin">
-<div class="row"><span class="lab">Día</span>
-<button class="chip on" data-d="all">Todos</button><button class="chip" data-d="today">Hoy</button><button class="chip" data-d="tomorrow">Mañana</button><button class="chip" data-d="weekend">Fin de semana</button><button class="chip" data-d="week">7 días</button>
-<input type="date" id="date" aria-label="Elegir día"></div>
-<div class="row"><span class="lab">Pueblo</span><select id="town"><option value="">Todos los pueblos</option></select></div>
-<div class="row"><span class="lab">Público</span><button class="chip on" data-f="all">Todos</button><button class="chip" data-f="fam">Niños y familia</button></div>
-<div class="row"><span class="lab">Precio</span><button class="chip on" data-p="all">Todos</button><button class="chip" data-p="free">Gratis</button><button class="chip" data-p="paid">De pago</button><button class="chip" data-p="unk">Sin precio indicado</button></div>
-</div></div>
-<main>
-<div id="count" class="sub" style="margin:12px 0 0"></div>
-<div id="list"></div>
-<div class="note"><b>Cómo se actualiza.</b> Cada día a las 06:15 (hora de Madrid) un proceso automático vuelve a leer las agendas oficiales de San Javier (turismo y deportes) y retira lo ya pasado. El resto de pueblos se revisa a mano cada día contra las notas y programas de sus ayuntamientos. La fecha de cada revisión aparece arriba.<br><br><b>Límites.</b> Si un ayuntamiento no publica el precio o la hora, aquí pone «sin precio indicado» o no se muestra hora. No inventamos datos. Los programas pueden cambiar: confirma siempre en el enlace de la fuente antes de salir. Algunos pueblos publican poco o tarde su agenda (por ejemplo, la agenda semanal de San Pedro del Pinatar no está al día en su web y usamos su programa de Navidad).</div>
-</main>
-<footer>Aulabrava · Proyecto informativo gratuito, sin publicidad ni cuentas. Contenido de las fuentes oficiales enlazadas; los derechos pertenecen a sus autores. Esta página no es de ningún ayuntamiento y puede contener errores o quedar desactualizada.</footer>
+<header><div class="wrap"><h1>Agenda Mar Menor</h1>
+<p>San Javier, San Pedro del Pinatar, Los Alcázares, Torre Pacheco y alrededores (hasta 50 km). Solo fuentes oficiales, con enlace en cada actividad.</p>
+<span class="stamp" id="stamp">Cargando…</span></div></header>
+<div class="wrap panel">
+ <div class="quick" id="quick">
+  <button class="chip" data-q="today">Hoy</button><button class="chip" data-q="tomorrow">Mañana</button><button class="chip" data-q="weekend">Fin de semana</button><button class="chip" data-q="week">7 días</button><button class="chip on" data-q="all">Todo</button>
+ </div>
+</div>
+<div class="strip"><div class="wrap"><div class="days" id="days"></div><div class="towns" id="towns"></div></div></div>
+<div class="wrap panel" style="padding-top:8px">
+ <div class="filters">
+  <input id="q" type="search" placeholder="Buscar (concierto, teatro, mercado…)" aria-label="Buscar">
+  <select id="price" aria-label="Precio"><option value="">Cualquier precio</option><option value="free">Gratis</option><option value="paid">De pago</option><option value="unk">Sin precio indicado</option></select>
+  <input id="date" type="date" aria-label="Añadir otra fecha" title="Añadir otra fecha">
+ </div>
+ <div class="tools2"><button class="chip" id="fam">Solo niños y familia</button><div class="seg"><button id="vday" class="on">Por día</button><button id="vtown">Por pueblo</button></div></div>
+ <div class="hint" style="padding:0">Toca uno o varios días para verlos y descargarlos en PDF. Toca un pueblo para filtrar (puedes elegir varios).</div>
+</div>
+<main class="wrap"><div class="count" id="count"></div><div id="list"></div></main>
+<footer>Aulabrava · Proyecto informativo gratuito, sin publicidad ni cuentas. Contenido de las fuentes oficiales enlazadas; los derechos pertenecen a sus autores. No es una página de ningún ayuntamiento y puede contener errores o quedar desactualizada: confirma siempre en la fuente.</footer>
+<div class="bar"><div class="wrap"><div class="tx" id="bartx"></div><button class="pdf" id="pdf">⬇ Descargar PDF</button></div></div>
+<script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js" defer></script>
 <script>
 const $=s=>document.querySelector(s);
-const st={d:'all',f:'all',p:'all',town:'',date:''};
+const st={sel:new Set(),towns:new Set(),view:'day',price:'',fam:false,q:'',quick:'all'};
+const TC={'San Javier':'#e8590c','San Pedro del Pinatar':'#0c8599','Los Alcázares':'#7048e8','Torre Pacheco':'#2f9e44','Pilar de la Horadada':'#d6336c','Orihuela':'#1971c2','Cartagena':'#8a5a2b','Murcia':'#b08900','Torrevieja':'#3b5bdb'};
+const tc=t=>TC[t]||'#495057';
+const hex=c=>[1,3,5].map(k=>parseInt(c.slice(k,k+2),16));
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
-const madridToday=()=>{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid'}).format(new Date());return p};
-const addDays=(s,n)=>{const d=new Date(s+'T12:00:00');d.setDate(d.getDate()+n);return iso(d)};
-const fmtDay=s=>new Date(s+'T12:00:00').toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long',timeZone:'Europe/Madrid'});
-const esc=t=>String(t||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const words=t=>new Set(t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z0-9]+/).filter(w=>w.length>3));
+const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Madrid'}).format(new Date());
+const D=s=>new Date(s+'T12:00:00');
+const addDays=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return iso(d)};
+const fmtDay=s=>D(s).toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'});
+const fmtShort=s=>D(s).toLocaleDateString('es-ES',{day:'numeric',month:'short'});
+const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const words=t=>new Set(norm(t).split(/[^a-z0-9]+/).filter(w=>w.length>3));
+const span=i=>(D(i.end)-D(i.start))/864e5;
+const isLong=i=>span(i)>=3;
 let ITEMS=[],META={};
 function dedupe(cur,auto){const out=[...cur];
  for(const a of auto){const wa=words(a.title);
-  const dup=cur.some(c=>c.town===a.town&&c.start===a.start&&[...words(c.title)].filter(w=>wa.has(w)).length>=2);
-  if(!dup)out.push(a)}
+  if(!cur.some(c=>c.town===a.town&&c.start===a.start&&[...words(c.title)].filter(w=>wa.has(w)).length>=2))out.push(a)}
  return out}
 async function load(){
  const j=u=>fetch(u+'?v='+Date.now()).then(r=>r.json());
- try{const [c,a,m]=await Promise.all([j('curated.json'),j('auto.json'),j('meta.json')]);
-  META=m;ITEMS=dedupe(c.items,a.items);}catch(e){$('#list').innerHTML='<div class="empty">No se pudieron cargar los datos. Recarga la página.</div>';return}
+ try{const [c,a,m]=await Promise.all([j('curated.json'),j('auto.json'),j('meta.json')]);META=m;ITEMS=dedupe(c.items,a.items)}
+ catch(e){$('#list').innerHTML='<div class="empty">No se pudieron cargar los datos. Recarga la página.</div>';return}
  const towns=[...new Set(ITEMS.map(i=>i.town))].sort((a,b)=>a.localeCompare(b,'es'));
- $('#town').innerHTML='<option value="">Todos los pueblos</option>'+towns.map(t=>`<option>${esc(t)}</option>`).join('');
+ window.TOWNS=towns;drawTowns();
  const f=s=>s?new Date(s).toLocaleString('es-ES',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'}):'—';
- $('#stamp').textContent='Actualización automática: '+f(META.auto_updated)+' · Revisión manual: '+f(META.curated_checked);
- $('#date').min=madridToday();
+ $('#stamp').textContent='Actualizado: '+f(META.auto_updated)+' · revisado: '+f(META.curated_checked);
+ $('#date').min=today();
  render()}
-function inRange(it,from,to){return it.end>=from&&it.start<=to}
+function passes(i){
+ if(st.towns.size&&!st.towns.has(i.town))return false;
+ if(st.fam&&!i.family)return false;
+ if(st.price==='free'&&i.free!==true)return false;
+ if(st.price==='paid'&&i.free!==false)return false;
+ if(st.price==='unk'&&i.free!==null&&i.free!==undefined)return false;
+ if(st.q){const h=norm([i.title,i.place,i.desc,i.town,i.source].join(' '));if(!st.q.split(/\s+/).every(w=>h.includes(w)))return false}
+ return true}
+// Estructura: {ongoing:[], days:[[dia,[items]]]}
+function build(daysSel){
+ const t=today();let list=ITEMS.filter(i=>i.end>=t&&passes(i));
+ const ongoing=[],by={};
+ if(daysSel&&daysSel.length){
+  const set=new Set(daysSel);
+  for(const i of list){
+   if(isLong(i)){if(daysSel.some(d=>d>=i.start&&d<=i.end))ongoing.push(i);continue}
+   for(const d of daysSel)if(d>=i.start&&d<=i.end)(by[d]=by[d]||[]).push(i)}
+  const arr=[...set].sort().map(d=>[d,(by[d]||[]).sort(byTime)]);
+  return{ongoing:ongoing.sort(byStart),days:arr}}
+ for(const i of list){
+  if(isLong(i)){ongoing.push(i);continue}
+  const d=i.start<t?t:i.start;(by[d]=by[d]||[]).push(i)}
+ return{ongoing:ongoing.sort(byStart),days:Object.keys(by).sort().map(d=>[d,by[d].sort(byTime)])}}
+const byTime=(a,b)=>(a.time||'99').localeCompare(b.time||'99')||a.title.localeCompare(b.title,'es');
+const byStart=(a,b)=>a.start.localeCompare(b.start)||a.title.localeCompare(b.title,'es');
+function drawTowns(){
+ const cnt={};ITEMS.filter(i=>i.end>=today()).forEach(i=>cnt[i.town]=(cnt[i.town]||0)+1);
+ $('#towns').innerHTML=(window.TOWNS||[]).map(t=>`<button class="tw${st.towns.has(t)?' on':''}" style="--c:${tc(t)}" data-t="${esc(t)}"><i></i>${esc(t)} <small>${cnt[t]||0}</small></button>`).join('');
+ document.querySelectorAll('.tw').forEach(b=>b.onclick=()=>{const t=b.dataset.t;st.towns.has(t)?st.towns.delete(t):st.towns.add(t);render()})}
+function card(i,showRange,dateLbl){
+ const tags=[];
+ if(i.free===true)tags.push('<span class="tag free">Gratis</span>');
+ else if(i.free===false)tags.push('<span class="tag pay">De pago</span>');
+ else tags.push('<span class="tag">Precio no indicado</span>');
+ if(i.family)tags.push('<span class="tag fam">Niños y familia</span>');
+ 
+ const tm=(dateLbl?`<div class="dt">${esc(dateLbl)}</div>`:'')+(i.time?`<div class="tm">${esc(i.time)}</div>`:`<div class="tm no">${showRange?'varios días':'sin hora'}</div>`);
+ const rg=i.start!==i.end?`<div class="rg">Del ${esc(fmtShort(i.start))} al ${esc(fmtShort(i.end))}</div>`:'';
+ return `<article class="ev" style="--c:${tc(i.town)}"><div class="tcol">${tm}</div><div class="bd"><div class="top"><span class="tp">${esc(i.town)}</span></div><h3>${esc(i.title)}</h3>${rg}<div class="pl">📍 ${i.place?esc(i.place):'Lugar no indicado en la fuente'}</div>${i.price?`<div class="pr">💶 ${esc(i.price)}</div>`:''}${i.desc?`<div class="ds">${esc(i.desc)}</div>`:''}<div class="chips">${tags.join('')}</div><div class="src">Fuente: <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.source)}</a></div></div></article>`}
+function strip(){
+ const t=today(),h=[];
+ const base=build(null);const cnt={};
+ for(const [d,a] of base.days)cnt[d]=a.length;
+ const extra=[...st.sel].filter(d=>d>addDays(t,20)).sort();
+ const all=[];for(let k=0;k<21;k++)all.push(addDays(t,k));all.push(...extra);
+ for(const d of all){
+  const dt=D(d),dow=dt.getDay();
+  const n=cnt[d]||0;
+  h.push(`<button class="dc${st.sel.has(d)?' on':''}${dow===0||dow===6?' we':''}${n?'':' zero'}" data-day="${d}"><small>${dt.toLocaleDateString('es-ES',{weekday:'short'}).replace('.','')}</small><b>${dt.getDate()}</b><i>${dt.toLocaleDateString('es-ES',{month:'short'}).replace('.','')}${n?' · '+n:''}</i></button>`)}
+ $('#days').innerHTML=h.join('');
+ document.querySelectorAll('.dc').forEach(b=>b.onclick=()=>{const d=b.dataset.day;st.sel.has(d)?st.sel.delete(d):st.sel.add(d);st.quick='';render()})}
+function pdfDays(){const t=today();if(st.sel.size)return[...st.sel].sort();return Array.from({length:7},(_,k)=>addDays(t,k))}
 function render(){
- const today=madridToday();let from=today,to=addDays(today,400);
- if(st.date){from=to=st.date}
- else if(st.d==='today')to=today;
- else if(st.d==='tomorrow')from=to=addDays(today,1);
- else if(st.d==='week')to=addDays(today,6);
- else if(st.d==='weekend'){const dow=new Date(today+'T12:00:00').getDay();const sat=dow===0?addDays(today,-1):addDays(today,(6-dow)%7);from=sat<today?today:sat;to=addDays(sat,1)}
- const specific=st.date||st.d!=='all';
- let items=ITEMS.filter(i=>i.end>=today&&inRange(i,from,to));
- if(st.town)items=items.filter(i=>i.town===st.town);
- if(st.f==='fam')items=items.filter(i=>i.family);
- if(st.p==='free')items=items.filter(i=>i.free===true);
- if(st.p==='paid')items=items.filter(i=>i.free===false);
- if(st.p==='unk')items=items.filter(i=>i.free===null||i.free===undefined);
- const long=i=>(new Date(i.end)-new Date(i.start))/864e5>=3;
- const groups={};const ongoing=[];
- for(const i of items){
-  if(long(i)&&!specific){ongoing.push(i);continue}
-  if(long(i)&&specific){(groups[from]=groups[from]||[]).push(i);continue}
-  const day=i.start<from?from:i.start;(groups[day]=groups[day]||[]).push(i)}
- const card=i=>{
-  const range=i.start!==i.end?`<div class="meta">Del ${fmtDay(i.start)} al ${fmtDay(i.end)}</div>`:'';
-  const tags=[];
-  if(i.free===true)tags.push('<span class="tag free">Gratis</span>');
-  else if(i.free===false)tags.push('<span class="tag pay">De pago</span>');
-  else tags.push('<span class="tag">Sin precio indicado</span>');
-  if(i.family)tags.push('<span class="tag fam">Niños y familia</span>');
-  tags.push(`<span class="tag">${esc(i.town)}</span>`);
-  return `<article class="card"><div class="top"><div class="t">${esc(i.title)}</div><div class="time">${esc(i.time)}</div></div>${range}
-  ${i.place?`<div class="meta">📍 ${esc(i.place)}</div>`:''}
-  ${i.price?`<div class="meta">💶 ${esc(i.price)}</div>`:''}
-  ${i.desc?`<div class="d">${esc(i.desc)}</div>`:''}
-  <div class="tags">${tags.join('')}</div>
-  <div class="src">Fuente: <a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.source)}</a></div></article>`};
+ const days=[...st.sel].sort();
+ const r=build(days);
+ const n=r.ongoing.length+r.days.reduce((s,x)=>s+x[1].length,0);
  let h='';
- if(ongoing.length)h+=`<h2 class="day">En curso (varios días)</h2>`+ongoing.map(card).join('');
- for(const d of Object.keys(groups).sort()){
-  const arr=groups[d].sort((a,b)=>(a.time||'99').localeCompare(b.time||'99'));
-  h+=`<h2 class="day">${fmtDay(d)}</h2>`+arr.map(card).join('')}
- $('#list').innerHTML=h||'<div class="empty">No hay actividades con estos filtros. Prueba con otro día o pueblo.</div>';
- $('#count').textContent=items.length+' actividades'}
-document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{st.d=b.dataset.d;st.date='';$('#date').value='';document.querySelectorAll('[data-d]').forEach(x=>x.classList.toggle('on',x===b));render()});
-document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{st.f=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));render()});
-document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{st.p=b.dataset.p;document.querySelectorAll('[data-p]').forEach(x=>x.classList.toggle('on',x===b));render()});
-$('#town').onchange=e=>{st.town=e.target.value;render()};
-$('#date').onchange=e=>{st.date=e.target.value;document.querySelectorAll('[data-d]').forEach(x=>x.classList.remove('on'));render()};
-load();
-</script>
-</body></html>
+ if(st.view==='town'){
+  const all=[...r.ongoing.map(i=>[i,null]),...r.days.flatMap(([d,arr])=>arr.map(i=>[i,d]))];
+  const by={};for(const [i,d] of all)(by[i.town]=by[i.town]||[]).push([i,d]);
+  for(const t of Object.keys(by).sort((a,b)=>a.localeCompare(b,'es'))){
+   h+=`<h2 class="day town" style="--c:${tc(t)}"><span class="tp">${esc(t)}</span> <span>${by[t].length} actividades</span></h2>`;
+   h+=by[t].sort((x,y)=>(x[1]||x[0].start).localeCompare(y[1]||y[0].start)||byTime(x[0],y[0])).map(([i,d])=>card(i,!d,d?fmtDay(d).replace(/^(\S+) (\d+) de (\S+)/,(m,w,n,mo)=>w.slice(0,3)+' '+n+' '+mo.slice(0,3)):'')).join('')}
+ }else{
+ if(r.ongoing.length)h+=`<h2 class="day">En curso <span>(varios días)</span></h2>`+r.ongoing.map(i=>card(i,true)).join('');
+ for(const [d,arr] of r.days){
+  h+=`<h2 class="day">${esc(fmtDay(d))} <span>${arr.length?arr.length+(arr.length===1?' actividad':' actividades'):''}</span></h2>`;
+  h+=arr.length?arr.map(i=>card(i)).join(''):'<div class="empty">No hay actividades oficiales publicadas para este día con estos filtros.</div>'}}
+ if(!h)h='<div class="empty">No hay actividades con estos filtros. Prueba con otro día, pueblo o búsqueda.</div>';
+ $('#list').innerHTML=h;
+ $('#count').textContent=days.length?`${n} actividades en ${days.length} ${days.length===1?'día':'días'} seleccionados`:`${n} actividades próximas`;
+ document.querySelectorAll('#quick .chip').forEach(b=>b.classList.toggle('on',b.dataset.q===st.quick));
+ $('#fam').classList.toggle('on',st.fam);$('#vday').classList.toggle('on',st.view==='day');$('#vtown').classList.toggle('on',st.view==='town');drawTowns();
+ strip();
+ const pd=pdfDays(),pr=build(pd);
+ const pn=pr.ongoing.length+pr.days.reduce((s,x)=>s+x[1].length,0);
+ $('#bartx').innerHTML=st.sel.size?`<b>${st.sel.size} ${st.sel.size===1?'día':'días'}</b> · ${pn} actividades en el PDF`:`PDF de <b>los próximos 7 días</b> · ${pn} actividades<br>Elige días arriba para otro PDF`}
+function quick(k){
+ const t=today();st.sel=new Set();st.quick=k;
+ if(k==='today')st.sel.add(t);
+ else if(k==='tomorrow')st.sel.add(addDays(t,1));
+ else if(k==='week')for(let n=0;n<7;n++)st.sel.add(addDays(t,n));
+ else if(k==='weekend'){const dow=D(t).getDay();const sat=dow===0?addDays(t,-1):addDays(t,(6-dow)%7);[sat,addDays(sat,1)].forEach(d=>{if(d>=t)st.sel.add(d)})}
+ render();const on=document.querySelector('.dc.on');if(on)on.scrollIntoView({inline:'center',block:'nearest'})}
+document.querySelectorAll('#quick .chip').forEach(b=>b.onclick=()=>quick(b.dataset.q));
+$('#vday').onclick=()=>{st.view='day';render()};$('#vtown').onclick=()=>{st.view='town';render()};
+$('#price').onchange=e=>{st.price=e.target.value;render()};
+$('#q').oninput=e=>{st.q=norm(e.target.value).trim();render()};
+$('#fam').onclick=()=>{st.fam=!st.fam;render()};
+$('#date').onchange=e=>{if(e.target.value){st.sel.add(e.target.value);st.quick='';e.target.value='';render()}};
+// ---------- PDF ----------
+const clean=t=>String(t==null?'':t).replace(/[\u2018\u2019]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/[\u2013\u2014]/g,'-').replace(/\u2026/g,'...').replace(/\u00A0/g,' ').replace(/\s*\u20AC/g,' EUR').replace(/[^\x20-\x7E\u00A1-\u00FF]/g,'');
+function makePDF(){
+ const {jsPDF}=window.jspdf;const doc=new jsPDF({unit:'mm',format:'a4'});
+ const W=210,H=297,M=10,G=6,CW=(W-2*M-G)/2,TW=11.5,BOT=H-13;
+ const days=pdfDays(),r=build(days);
+ let col=0,y=0,topY=27,page=1;
+ const X=()=>M+col*(CW+G);
+ const hdrFirst=()=>{
+  doc.setFillColor(15,39,71);doc.rect(0,0,W,21,'F');
+  doc.setTextColor(255,255,255);doc.setFont('helvetica','bold');doc.setFontSize(17);doc.text('Agenda Mar Menor',M,10.5);
+  doc.setFont('helvetica','normal');doc.setFontSize(8.5);
+  const a=D(days[0]),b=D(days[days.length-1]);
+  const rng=days.length===1?fmtDay(days[0]):(fmtDay(days[0])+(days.length>2||days[days.length-1]!==addDays(days[0],days.length-1)?' ... ':' y ')+fmtDay(days[days.length-1]));
+  doc.text(clean(rng),M,16.5);
+  const fl=[];if(st.towns.size)fl.push([...st.towns].join(', '));if(st.fam)fl.push('niños y familia');if(st.price)fl.push({free:'gratis',paid:'de pago',unk:'sin precio'}[st.price]);if(st.q)fl.push('"'+st.q+'"');
+  doc.setFontSize(8);doc.text(clean(fl.length?'Filtros: '+fl.join(', '):'San Javier y alrededores (50 km)'),W-M,10.5,{align:'right'});
+  doc.text('Solo fuentes oficiales',W-M,16.5,{align:'right'});
+  doc.setTextColor(0,0,0)};
+ const hdrNext=()=>{doc.setDrawColor(210,215,225);doc.setLineWidth(.2);doc.line(M,12,W-M,12);doc.setFontSize(8);doc.setTextColor(90,100,125);doc.setFont('helvetica','bold');doc.text('Agenda Mar Menor',M,9);doc.setFont('helvetica','normal');doc.text(clean(days.length===1?fmtDay(days[0]):fmtShort(days[0])+' - '+fmtShort(days[days.length-1])),W-M,9,{align:'right'});doc.setTextColor(0,0,0)};
+ hdrFirst();y=topY;
+ {const present=[...new Set([...r.ongoing,...r.days.flatMap(x=>x[1])].map(i=>i.town))].sort((a,b)=>a.localeCompare(b,'es'));
+  let lx=M,ly=26;doc.setFontSize(7.3);doc.setFont('helvetica','bold');
+  for(const t of present){const w=doc.getTextWidth(clean(t))+6;if(lx+w>W-M){lx=M;ly+=4.6;y+=4.6}
+   doc.setFillColor(...hex(tc(t)));doc.rect(lx,ly-2.2,2.6,2.6,'F');doc.setTextColor(60,68,90);doc.text(clean(t),lx+3.6,ly);lx+=w+3}
+  doc.setTextColor(0,0,0);y+=4.2;topY=Math.max(topY,y)}
+ const nextCol=()=>{if(col===0){col=1;y=topY}else{doc.addPage();page++;col=0;topY=17;hdrNext();y=topY}};
+ const LH=3.5;
+ const entry=i=>{
+  doc.setFont('helvetica','bold');doc.setFontSize(8.5);
+  const tl=doc.splitTextToSize(clean(i.title),CW-TW-3);
+  doc.setFontSize(7.3);const tn=clean(i.town).toUpperCase();const pw=doc.getTextWidth(tn+'  ');
+  doc.setFont('helvetica','normal');doc.setFontSize(7.5);
+  const pr=i.price&&i.free!==true?i.price:(i.free===true?(i.price||'Gratis'):'');
+  const txt=clean((i.start!==i.end?'Del '+fmtShort(i.start)+' al '+fmtShort(i.end)+'. ':'')+(i.place||'Lugar no indicado')+(pr?' · '+pr:''));
+  const l0=doc.splitTextToSize(txt,CW-TW-3-pw);const first=l0[0]||'';
+  const rest=txt.slice(first.length).trim();const more=rest?doc.splitTextToSize(rest,CW-TW-3):[];
+  return{tl,tn,pw,ml:[first,...more],h:tl.length*LH+(1+more.length)*3.2+2.4}};
+ const drawEntry=(i,e,tm)=>{
+  const c=hex(tc(i.town));doc.setFillColor(...c);doc.rect(X(),y+.2,1.1,e.h-1.8,'F');
+  const x0=X()+2.6;
+  doc.setFont('helvetica','bold');doc.setFontSize(8.5);doc.setTextColor(200,75,10);doc.text(clean(tm),x0,y+3);
+  doc.setTextColor(0,0,0);doc.text(e.tl,x0+TW-1,y+3);
+  const ly=y+3+(e.tl.length-1)*LH+3.3;
+  doc.setFontSize(7.3);doc.setTextColor(...c);doc.text(e.tn,x0+TW-1,ly);
+  doc.setFont('helvetica','normal');doc.setFontSize(7.5);doc.setTextColor(60,68,90);doc.text(e.ml[0],x0+TW-1+e.pw,ly);
+  if(e.ml.length>1)doc.text(e.ml.slice(1),x0+TW-1,ly+3.2);
+  doc.setTextColor(0,0,0);y+=e.h;
+  doc.setDrawColor(228,232,240);doc.setLineWidth(.15);doc.line(X(),y-.9,X()+CW,y-.9)};
+ const heading=(txt,rgb)=>{
+  doc.setFillColor(...rgb);doc.roundedRect(X(),y,CW,6,1,1,'F');doc.setTextColor(255,255,255);doc.setFont('helvetica','bold');doc.setFontSize(9);
+  const s=clean(txt);doc.text(s.charAt(0).toUpperCase()+s.slice(1),X()+2,y+4.2);doc.setTextColor(0,0,0);y+=7.4};
+ const block=(txt,rgb,arr,showT)=>{
+  if(!arr.length){const need=6+7.4+4;if(y+need>BOT)nextCol();heading(txt,rgb);doc.setFont('helvetica','italic');doc.setFontSize(7.5);doc.setTextColor(110,118,140);doc.text('Sin actividades oficiales publicadas',X(),y+2.5);doc.setTextColor(0,0,0);y+=6;return}
+  const es=arr.map(entry);
+  if(y+7.4+es[0].h>BOT)nextCol();
+  heading(txt,rgb);
+  arr.forEach((i,k)=>{
+   if(y+es[k].h>BOT){nextCol();heading(txt+' (cont.)',rgb)}
+   drawEntry(i,es[k],i.time||(showT?'':'--'))});
+  y+=2};
+ for(const [d,arr] of r.days)block(fmtDay(d),[15,39,71],arr,false);
+ if(r.ongoing.length)block('En curso estos dias',[90,100,125],r.ongoing,true);
+ const total=doc.getNumberOfPages();
+ for(let p=1;p<=total;p++){doc.setPage(p);doc.setFont('helvetica','normal');doc.setFontSize(7);doc.setTextColor(110,118,140);
+  doc.text(clean('Aulabrava · aulabrava-lab.github.io/agenda · Datos de fuentes oficiales (enlaces en la web). Actualizado '+((META.auto_updated||'').slice(0,16).replace('T',' '))+'. Confirma siempre en la fuente.'),M,H-6);
+  doc.text(p+' / '+total,W-M,H-6,{align:'right'})}
+ return doc}
+$('#pdf').onclick=()=>{
+ if(!window.jspdf){alert('No se pudo cargar el generador de PDF. Se abre la impresión del navegador: elige "Guardar como PDF".');window.print();return}
+ const doc=makePDF();doc.save('agenda-mar-menor-'+today()+'.pdf')};
+load().then(()=>{
+ const p=new URLSearchParams(location.search);
+ if(p.get('selftest')){const go=()=>{if(!window.jspdf)return setTimeout(go,200);
+  if(p.get('days')){st.sel=new Set(p.get('days').split(','))}
+  const doc=makePDF();const pre=document.createElement('pre');pre.id='pdfout';pre.textContent=doc.output('datauristring').split(',')[1];pre.dataset.pages=doc.getNumberOfPages();document.body.appendChild(pre)};go()}});
+</script></body></html>
