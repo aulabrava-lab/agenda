@@ -290,7 +290,7 @@
    "price": "20 € (precio de la programación de otoño)",
    "free": false,
    "family": false,
-   "desc": "Entradas en sanjavier.sacatuentrada.es.",
+   "desc": "Entradas en sanjavier.sacatuentrada.es. Ojo: la web de entradas indica 11 de diciembre, mientras la nota oficial de Línea Verde (18/11) mantiene el domingo 6 a las 19:00.",
    "url": "https://www.lineaverdesanjavier.es/lv/comunicaciones.asp?comunicacion=665906&page=1",
    "source": "Línea Verde, Ayuntamiento de San Javier (18/11/2026)"
   },
@@ -2715,6 +2715,48 @@
    "desc": "Termina con fuegos artificiales. Autobuses urbanos gratis todo el día. Programa completo con horarios en navidad.cartagena.es.",
    "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90896&pagina=1&t=",
    "source": "Ayuntamiento de Cartagena, programación de Navidad 2026 (03/12/2026)"
+  },
+  {
+   "town": "San Javier",
+   "title": "«Los Tres Cerditos. El Musical»",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "time": "17:30",
+   "place": "Teatro de Invierno (Parque Almansa)",
+   "price": "12 €",
+   "free": false,
+   "family": true,
+   "desc": "Entradas en sanjavier.sacatuentrada.es.",
+   "url": "https://www.lineaverdesanjavier.es/lv/comunicaciones.asp?comunicacion=665745&page=1",
+   "source": "Línea Verde, Ayuntamiento de San Javier (17/11/2026)"
+  },
+  {
+   "town": "San Javier",
+   "title": "«Timón y Pumba. El Musical»",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "time": "17:30",
+   "place": "Teatro de Invierno (Parque Almansa)",
+   "price": "15 €",
+   "free": false,
+   "family": true,
+   "desc": "Entradas en sanjavier.sacatuentrada.es.",
+   "url": "https://www.lineaverdesanjavier.es/lv/comunicaciones.asp?comunicacion=665745&page=1",
+   "source": "Línea Verde, Ayuntamiento de San Javier (17/11/2026)"
+  },
+  {
+   "town": "San Javier",
+   "title": "«Hansel y Gretel. El Musical»",
+   "start": "2027-01-04",
+   "end": "2027-01-04",
+   "time": "18:30",
+   "place": "Teatro de Invierno (Parque Almansa)",
+   "price": "12 €",
+   "free": false,
+   "family": true,
+   "desc": "Entradas en sanjavier.sacatuentrada.es.",
+   "url": "https://www.lineaverdesanjavier.es/lv/comunicaciones.asp?comunicacion=665745&page=1",
+   "source": "Línea Verde, Ayuntamiento de San Javier (17/11/2026)"
   }
  ]
-}
+  }
