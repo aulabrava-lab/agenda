@@ -113,20 +113,6 @@
    "source": "Ayuntamiento de Cartagena (01/12/2026)"
   },
   {
-   "town": "Cartagena",
-   "title": "«Feliz Navidad, Bona Saturnalia» (actividad familiar)",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "11:30",
-   "place": "Museo del Teatro Romano",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Cómo celebraban los romanos las Saturnales. Información y reservas en la nota del Ayuntamiento.",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?id=90666",
-   "source": "Ayuntamiento de Cartagena (29/11/2026)"
-  },
-  {
    "town": "San Javier",
    "title": "La Peña Recicla: campaña de recogida de vidrio de Ecovidrio",
    "start": "2026-12-05",
@@ -225,20 +211,6 @@
    "source": "Ayuntamiento de San Javier, Programa de Fiestas Patronales 2026 (Concejalía de Fiestas)"
   },
   {
-   "town": "Cartagena",
-   "title": "Ruta «Del Teatro a la Domus del Pórtico»",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "",
-   "place": "Salida: Museo del Teatro Romano",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?id=90666",
-   "source": "Ayuntamiento de Cartagena (29/11/2026)"
-  },
-  {
    "town": "Los Alcázares",
    "title": "Memorial ciclista Antonio Vázquez Gómez",
    "start": "2026-12-06",
@@ -253,20 +225,6 @@
    "source": "Ayuntamiento de Los Alcázares, Programa Navidad 2026 (PDF)"
   },
   {
-   "town": "Cartagena",
-   "title": "Museo del Teatro Romano, apertura ampliada del puente",
-   "start": "2026-12-06",
-   "end": "2026-12-08",
-   "time": "10:00",
-   "place": "Museo del Teatro Romano",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "Abierto de 10:00 a 18:00.",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?id=90666",
-   "source": "Ayuntamiento de Cartagena (29/11/2026)"
-  },
-  {
    "town": "Los Alcázares",
    "title": "Langosta Flea Market",
    "start": "2026-12-06",
@@ -279,20 +237,6 @@
    "desc": "De 10:00 a 15:00.",
    "url": "https://losalcazares.es/wp-content/uploads/2026/11/ALCAZARES-NAVIDAD-2026-2609FR044_web.pdf",
    "source": "Ayuntamiento de Los Alcázares, Programa Navidad 2026 (PDF)"
-  },
-  {
-   "town": "Cartagena",
-   "title": "Ruta «Cartagena Romana y Mediterránea» (con paseo en barco)",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "11:30",
-   "place": "Salida: Museo del Teatro Romano",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "También el 8 de diciembre.",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?id=90666",
-   "source": "Ayuntamiento de Cartagena (29/11/2026)"
   },
   {
    "town": "San Javier",
@@ -433,20 +377,6 @@
    "desc": "",
    "url": "https://juventudsanjavier.es/ya-huele-a-fiestas-en-san-javier-aqui-tienes-el-programa-de-este-ano/",
    "source": "Ayuntamiento de San Javier, Programa de Fiestas Patronales 2026 (Concejalía de Fiestas)"
-  },
-  {
-   "town": "Cartagena",
-   "title": "Ruta «Cartagena Romana y Mediterránea» (con paseo en barco)",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": "11:30",
-   "place": "Salida: Museo del Teatro Romano",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?id=90666",
-   "source": "Ayuntamiento de Cartagena (29/11/2026)"
   },
   {
    "town": "Los Alcázares",
@@ -2099,6 +2029,118 @@
    "desc": "Hora y precio no indicados en la fuente. Consultar al Ayuntamiento de Torre Pacheco.",
    "url": "https://cartagenadiario.es/circuito-profesional-murmurarte-diciembre-37-espectaculos-22-municipios-region-murcia/",
    "source": "Circuito Profesional de Artes Escénicas y Música, Consejería de Turismo, Cultura y Deportes (ICA), según nota de prensa del 30/11/2026"
+  },
+  {
+   "town": "Cartagena",
+   "title": "Ruta guiada «Caminos de Roma»",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": "10:30",
+   "place": "Casa de la Fortuna, Cardo Máximo y Museo del Foro Romano",
+   "price": "13 € (reducida 10 €, Club 6,50 €)",
+   "free": null,
+   "family": false,
+   "desc": "Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
+   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
+   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
+  },
+  {
+   "town": "Cartagena",
+   "title": "«Feliz Navidad, Bona Saturnalia» (actividad familiar)",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": "11:30",
+   "place": "Museo del Teatro Romano",
+   "price": "3 € tarifa única",
+   "free": null,
+   "family": true,
+   "desc": "Cómo celebraban los romanos las Saturnales. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
+   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
+   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
+  },
+  {
+   "town": "Cartagena",
+   "title": "Escape Room Peral (actividad familiar)",
+   "start": "2026-12-05",
+   "end": "2026-12-08",
+   "time": "16:00",
+   "place": "Casa-Museo Isaac Peral",
+   "price": "10 € (Club gratis)",
+   "free": null,
+   "family": true,
+   "desc": "5, 6, 7 y 8 de diciembre. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
+   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
+   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
+  },
+  {
+   "town": "Cartagena",
+   "title": "Ruta «Cartagena Romana y Mediterránea» con paseo en barco",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "11:30",
+   "place": "Salida: Museo del Teatro Romano",
+   "price": "16 € (reducida 14 €, Club 8 €)",
+   "free": null,
+   "family": true,
+   "desc": "Teatro Romano, Museo del Foro Romano y barco turístico a las 16:00. Mismo recorrido el 8 de diciembre. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
+   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
+   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
+  },
+  {
+   "town": "Cartagena",
+   "title": "Ruta «Cartagena Romana y Mediterránea» con paseo en barco",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "time": "11:30",
+   "place": "Salida: Museo del Teatro Romano",
+   "price": "16 € (reducida 14 €, Club 8 €)",
+   "free": null,
+   "family": true,
+   "desc": "Teatro Romano, Museo del Foro Romano y barco turístico a las 16:00. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
+   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
+   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
+  },
+  {
+   "town": "Cartagena",
+   "title": "Visita «Del Teatro a la Domus del Pórtico»",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "11:00",
+   "place": "Museo del Teatro Romano y Domus del Pórtico",
+   "price": "7 € (Club 3 €)",
+   "free": null,
+   "family": false,
+   "desc": "El Ayuntamiento no indica hora en su nota; el Consorcio indica 11:00. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
+   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
+   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
+  },
+  {
+   "town": "Cartagena",
+   "title": "«Regreso al pasado»: visita guiada con realidad virtual",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "time": "11:00",
+   "place": "Museo del Foro Romano",
+   "price": "12 € (reducida 10 €, Club 6 €)",
+   "free": null,
+   "family": true,
+   "desc": "6, 7 y 8 de diciembre. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
+   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
+   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
+  },
+  {
+   "town": "Cartagena",
+   "title": "Museo del Teatro Romano con horario ampliado del puente",
+   "start": "2026-12-06",
+   "end": "2026-12-08",
+   "time": "10:00",
+   "place": "Museo del Teatro Romano",
+   "price": "",
+   "free": null,
+   "family": false,
+   "desc": "Abierto de 10:00 a 18:00 los días 6, 7 y 8. Precio de entrada suelta no indicado. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
+   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
+   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
   }
  ]
 }
