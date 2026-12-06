@@ -1,7 +1,8 @@
 name: Actualizar agenda
 on:
   schedule:
-    - cron: "15 5 * * *"
+    - cron: "23 3 * * *"
+    - cron: "37 5 * * *"
   workflow_dispatch:
 permissions:
   contents: write
