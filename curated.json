@@ -1,20 +1,6 @@
 {
  "items": [
   {
-   "town": "San Javier",
-   "title": "Fiestas Patronales de San Francisco Javier",
-   "start": "2026-12-02",
-   "end": "2026-12-08",
-   "time": "",
-   "place": "San Javier (Plaza de España y recinto ferial)",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Del 20 de noviembre al 8 de diciembre: carpa de fiestas con barracas de las peñas, conciertos, actos religiosos y fuegos artificiales.",
-   "url": "https://juventudsanjavier.es/ya-huele-a-fiestas-en-san-javier-aqui-tienes-el-programa-de-este-ano/",
-   "source": "Ayuntamiento de San Javier, Programa de Fiestas Patronales 2026 (Concejalía de Fiestas)"
-  },
-  {
    "town": "Torrevieja",
    "title": "Espectáculo de luz y sonido en la calle Concepción",
    "start": "2026-12-02",
@@ -27,34 +13,6 @@
    "desc": "Dos pases diarios, a las 19:00 y a las 20:30, de al menos ocho minutos.",
    "url": "https://torrevieja.es/es/noticias/2026-11-18-torrevieja-enciende-este-sabado-alumbrado-fiestas-patronales-navidad",
    "source": "Ayuntamiento de Torrevieja (18/11/2026)"
-  },
-  {
-   "town": "Cartagena",
-   "title": "Mercado del Encanto, edición de Navidad",
-   "start": "2026-12-05",
-   "end": "2026-12-08",
-   "time": "11:00",
-   "place": "Casino de Cartagena (calle Mayor)",
-   "price": "Entrada gratuita",
-   "free": true,
-   "family": true,
-   "desc": "Sábado a lunes de 11:00 a 21:00, martes de 11:00 a 19:00.",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?id=90798",
-   "source": "Ayuntamiento de Cartagena (01/12/2026)"
-  },
-  {
-   "town": "San Javier",
-   "title": "Cierre de las fiestas: la carpa permanece abierta hasta la tarde",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": "",
-   "place": "Recinto ferial (carpa municipal)",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "",
-   "url": "https://juventudsanjavier.es/ya-huele-a-fiestas-en-san-javier-aqui-tienes-el-programa-de-este-ano/",
-   "source": "Ayuntamiento de San Javier, Programa de Fiestas Patronales 2026 (Concejalía de Fiestas)"
   },
   {
    "town": "Los Alcázares",
@@ -842,20 +800,6 @@
   },
   {
    "town": "San Javier",
-   "title": "Menú especial Inmaculada Concepción (Fernández Tudela)",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": "",
-   "place": "C.D.S.C.M. Fernández Tudela, Paseo Atalayón s/n, Santiago de la Ribera",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "Menú especial publicado en el programa del club. Precio no indicado en la fuente.",
-   "url": "https://ejercitodelaireydelespacio.defensa.gob.es/EA/cdscfernandeztudela/.galleries/pdf/LIBRO-NAVIDAD-26.pdf",
-   "source": "Programa de Actividades y eventos Navidad 2026-27, C.D.S.C.M. Fernández Tudela (Ejército del Aire y del Espacio)"
-  },
-  {
-   "town": "San Javier",
    "title": "Menú especial Virgen de Loreto (Fernández Tudela)",
    "start": "2026-12-10",
    "end": "2026-12-10",
@@ -1033,34 +977,6 @@
    "free": null,
    "family": true,
    "desc": "Abierta hasta el 5 de enero de 2027, de 10:30 a 14:00 y de 17:00 a 20:30.",
-   "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
-   "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
-  },
-  {
-   "town": "San Pedro del Pinatar",
-   "title": "Momentos en el balneario: visita teatralizada",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": "12:00",
-   "place": "Balneario de Las Monjas",
-   "price": "Gratis",
-   "free": true,
-   "family": true,
-   "desc": "Primera visita del ciclo «Momentos en el Balneario»: patrimonio e historia del Balneario de Las Monjas, Lo Pagán. C/ Campoamor (playa de Villananitos). Organiza Concejalía de Festejos. Reserva y duración no indicadas en la fuente.",
-   "url": "https://www.turismoregiondemurcia.es/es/evento/momentos-en-el-balneario:-visita-teatralizada-M448283/",
-   "source": "Turismo Región de Murcia (web oficial) y programa oficial «El Pueblo de la Navidad» del Ayuntamiento de San Pedro del Pinatar"
-  },
-  {
-   "town": "San Pedro del Pinatar",
-   "title": "«Lilibú», teatro de calle",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": "18:00",
-   "place": "Plaza de la Constitución",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "",
    "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
    "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
   },
@@ -1611,62 +1527,6 @@
    "source": "Prensa regional (cartagenadiario.es). Pendiente de confirmar en fuente oficial"
   },
   {
-   "town": "Cartagena",
-   "title": "Escape Room Peral (actividad familiar)",
-   "start": "2026-12-05",
-   "end": "2026-12-08",
-   "time": "16:00",
-   "place": "Casa-Museo Isaac Peral",
-   "price": "10 € (Club gratis)",
-   "free": null,
-   "family": true,
-   "desc": "5, 6, 7 y 8 de diciembre. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
-   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
-  },
-  {
-   "town": "Cartagena",
-   "title": "Ruta «Cartagena Romana y Mediterránea» con paseo en barco",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": "11:30",
-   "place": "Salida: Museo del Teatro Romano",
-   "price": "16 € (reducida 14 €, Club 8 €)",
-   "free": null,
-   "family": true,
-   "desc": "Teatro Romano, Museo del Foro Romano y barco turístico a las 16:00. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
-   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
-  },
-  {
-   "town": "Cartagena",
-   "title": "«Regreso al pasado»: visita guiada con realidad virtual",
-   "start": "2026-12-06",
-   "end": "2026-12-08",
-   "time": "11:00",
-   "place": "Museo del Foro Romano",
-   "price": "12 € (reducida 10 €, Club 6 €)",
-   "free": null,
-   "family": true,
-   "desc": "6, 7 y 8 de diciembre. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
-   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
-  },
-  {
-   "town": "Cartagena",
-   "title": "Museo del Teatro Romano con horario ampliado del puente",
-   "start": "2026-12-06",
-   "end": "2026-12-08",
-   "time": "10:00",
-   "place": "Museo del Teatro Romano",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "Abierto de 10:00 a 18:00 los días 6, 7 y 8. Precio de entrada suelta no indicado. Reservas: 968 50 00 93 y 968 50 48 02, o web de Cartagena Puerto de Culturas.",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
-   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
-  },
-  {
    "town": "Pilar de la Horadada",
    "title": "«Una Navidad mágica» con el mago Guillermo Avilés",
    "start": "2026-12-12",
@@ -1747,20 +1607,6 @@
    "free": null,
    "family": true,
    "desc": "Con la Coral Discantus. Precio no indicado en la fuente.",
-   "url": "https://navidadmurcia.es/",
-   "source": "Ayuntamiento de Murcia, portal oficial Navidad 2026 (navidadmurcia.es)"
-  },
-  {
-   "town": "Murcia",
-   "title": "Espectáculo «Coreodance navideña»",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": "13:00",
-   "place": "Plaza Circular",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Talleres en familia de 11 a 14 h. Precio no indicado en la fuente.",
    "url": "https://navidadmurcia.es/",
    "source": "Ayuntamiento de Murcia, portal oficial Navidad 2026 (navidadmurcia.es)"
   },
@@ -2337,20 +2183,6 @@
    "desc": "Entradas en culturatorrevieja.com y taquilla del Teatro Municipal.",
    "url": "https://culturatorrevieja.com/programacion/",
    "source": "Cultura Torrevieja, portal oficial municipal (culturatorrevieja.com)"
-  },
-  {
-   "town": "Cartagena",
-   "title": "Pasaporte cultural «Agencia del tiempo»",
-   "start": "2026-12-05",
-   "end": "2026-12-08",
-   "time": "",
-   "place": "Muralla Púnica, Museo del Foro Romano y Museo del Teatro Romano",
-   "price": "16 € (Club Cartagena Puerto de Culturas gratis)",
-   "free": false,
-   "family": true,
-   "desc": "Actividad de exploración libre con acertijos y pruebas de observación, en horario de apertura. Reservas: 968 50 00 93 y 968 50 48 02.",
-   "url": "https://www.cartagena.es/detalle_noticias.asp?c=&d=&h=&id=90746&pagina=1&t=",
-   "source": "Consorcio Cartagena Puerto de Culturas, vía Ayuntamiento de Cartagena (30/11/2026)"
   },
   {
    "town": "Murcia",
