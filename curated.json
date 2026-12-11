@@ -800,20 +800,6 @@
   },
   {
    "town": "San Javier",
-   "title": "Menú especial Virgen de Loreto (Fernández Tudela)",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "",
-   "place": "C.D.S.C.M. Fernández Tudela, Paseo Atalayón s/n, Santiago de la Ribera",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "Menú especial publicado en el programa del club.",
-   "url": "https://ejercitodelaireydelespacio.defensa.gob.es/EA/cdscfernandeztudela/.galleries/pdf/LIBRO-NAVIDAD-26.pdf",
-   "source": "Programa de Actividades y eventos Navidad 2026-27, C.D.S.C.M. Fernández Tudela (Ejército del Aire y del Espacio)"
-  },
-  {
-   "town": "San Javier",
    "title": "Triatlón de mesa por parejas: tute, dominó y parchís",
    "start": "2026-12-12",
    "end": "2026-12-13",
@@ -895,20 +881,6 @@
    "desc": "Invitación del club.",
    "url": "https://ejercitodelaireydelespacio.defensa.gob.es/EA/cdscfernandeztudela/.galleries/pdf/LIBRO-NAVIDAD-26.pdf",
    "source": "Programa de Actividades y eventos Navidad 2026-27, C.D.S.C.M. Fernández Tudela (Ejército del Aire y del Espacio)"
-  },
-  {
-   "town": "San Javier",
-   "title": "Celebración de la Virgen de Loreto, Patrona del Ejército del Aire",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "",
-   "place": "C.D.S.C.M. Ruiz de Alda, C/ Cuatro Vientos s/n, Santiago de la Ribera",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "Evento publicado en la web del club. Hora no indicada en la fuente.",
-   "url": "https://ejercitodelaireydelespacio.defensa.gob.es/EA/cdscruizdealda/Noticias/Noticia/Celebracion-de-Nuestra-Senora-la-Virgen-de-Loreto-Patrona-del-Ejercito-del-Aire/",
-   "source": "C.D.S.C.M. Ruiz de Alda (Ejército del Aire y del Espacio), web oficial"
   },
   {
    "town": "San Javier",
@@ -1889,20 +1861,6 @@
    "desc": "Entradas en sanjavier.sacatuentrada.es.",
    "url": "https://www.lineaverdesanjavier.es/lv/comunicaciones.asp?comunicacion=665745&page=1",
    "source": "Línea Verde, Ayuntamiento de San Javier (17/11/2026)"
-  },
-  {
-   "town": "Torrevieja",
-   "title": "El Cascanueces: Imperial Heritage Ballet",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "20:30",
-   "place": "Teatro Municipal de Torrevieja",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Entradas en culturatorrevieja.com y taquilla del Teatro Municipal.",
-   "url": "https://culturatorrevieja.com/programacion/",
-   "source": "Cultura Torrevieja, portal oficial municipal (culturatorrevieja.com)"
   },
   {
    "town": "Torrevieja",
