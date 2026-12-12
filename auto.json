@@ -2,6 +2,20 @@
  "items": [
   {
    "town": "San Javier",
+   "title": "Tenis. MásterClass de saques",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": "10:00",
+   "place": "",
+   "price": "",
+   "free": null,
+   "family": true,
+   "desc": "MásterClass de saques El sábado, 12 de diciembre de 2026 Pistas de tenis Más Información",
+   "url": "https://deportes.sanjavier.es/eventos/tenis-masterclass-de-saques/",
+   "source": "San Javier Deportes (agenda oficial)"
+  },
+  {
+   "town": "San Javier",
    "title": "Tres cerditos – EL MUSICAL",
    "start": "2026-12-27",
    "end": "2026-12-27",
