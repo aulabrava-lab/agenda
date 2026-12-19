@@ -43,20 +43,6 @@
    "source": "Ayuntamiento de Pilar de la Horadada, Línea Verde (27/11/2026)"
   },
   {
-   "town": "Los Alcázares",
-   "title": "Fin de semana en La Torre (jóvenes 11-16 años)",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "time": "19:00",
-   "place": "Espacio Joven La Torre",
-   "price": "Gratis",
-   "free": true,
-   "family": true,
-   "desc": "De 19:00 a 23:00.",
-   "url": "https://losalcazares.es/wp-content/uploads/2026/11/ALCAZARES-NAVIDAD-2026-2609FR044_web.pdf",
-   "source": "Ayuntamiento de Los Alcázares, Programa Navidad 2026 (PDF)"
-  },
-  {
    "town": "Orihuela",
    "title": "«El friki de las galaxias»",
    "start": "2026-12-19",
@@ -814,34 +800,6 @@
   },
   {
    "town": "San Pedro del Pinatar",
-   "title": "Navidad Rock con La Pandilla de Drilo",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "time": "18:00",
-   "place": "Plaza de la Constitución",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "",
-   "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
-   "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
-  },
-  {
-   "town": "San Pedro del Pinatar",
-   "title": "Bingo a beneficio de AFACMUR",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "time": "21:00",
-   "place": "Casino Cultural",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "Organiza Asociación Amas de Casa.",
-   "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
-   "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
-  },
-  {
-   "town": "San Pedro del Pinatar",
    "title": "Canta-baila «Gru, mi villano favorito»",
    "start": "2026-12-19",
    "end": "2026-12-19",
@@ -1483,20 +1441,6 @@
    "desc": "Entradas en sanjavier.sacatuentrada.es.",
    "url": "https://www.lineaverdesanjavier.es/lv/comunicaciones.asp?comunicacion=665745&page=1",
    "source": "Línea Verde, Ayuntamiento de San Javier (17/11/2026)"
-  },
-  {
-   "town": "Torrevieja",
-   "title": "«Soñando con Mary»: musical tributo a Mary Poppins (Coro Colegio La Purísima)",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "time": "19:00",
-   "place": "Teatro Municipal de Torrevieja",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Entradas en culturatorrevieja.com y taquilla del Teatro Municipal.",
-   "url": "https://culturatorrevieja.com/programacion/",
-   "source": "Cultura Torrevieja, portal oficial municipal (culturatorrevieja.com)"
   },
   {
    "town": "Torrevieja",

@@ -100,20 +100,6 @@
   },
   {
    "town": "San Javier",
-   "title": "Visita guiada gratuita en Santiago de la Ribera",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "time": "10:00",
-   "place": "",
-   "price": "",
-   "free": true,
-   "family": false,
-   "desc": "Comienza en el Centro Cívico Príncipe de Asturias, C/Padre Juan s/n de Santiago de la Ribera. 🔎Qué ver: ruta cultural por Santiago de la Ribera con paradas en puntos emblemáticos e historia local",
-   "url": "https://turismo.sanjavier.es/event/visita-guiada-gratuita-en-santiago-de-la-ribera/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
    "title": "Tuba Noël | San Javier",
    "start": "2026-12-21",
    "end": "2026-12-21",
@@ -306,6 +292,20 @@
    "family": false,
    "desc": "Desde las 12:00 horas en Castillos de Mar, km 5 🔎10 horas de música con DJs y grupos en directo. Evento benéfico por la rehabilitación de Jacobo",
    "url": "https://turismo.sanjavier.es/event/christmas-day-iii-edicion-la-manga-del-mar-menor/",
+   "source": "Turismo San Javier (agenda oficial)"
+  },
+  {
+   "town": "San Javier",
+   "title": "Visita guiada gratuita en Santiago de la Ribera",
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "time": "10:00",
+   "place": "",
+   "price": "",
+   "free": true,
+   "family": false,
+   "desc": "Comienza en el Centro Cívico Príncipe de Asturias, C/Padre Juan s/n de Santiago de la Ribera. 🔎Qué ver: ruta cultural por Santiago de la Ribera con paradas en puntos emblemáticos e historia local",
+   "url": "https://turismo.sanjavier.es/event/visita-guiada-gratuita-en-santiago-de-la-ribera/",
    "source": "Turismo San Javier (agenda oficial)"
   },
   {
