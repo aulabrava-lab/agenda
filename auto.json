@@ -2,48 +2,6 @@
  "items": [
   {
    "town": "San Javier",
-   "title": "Taller de manualidades navideñas | San Javier",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": "12:00",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "LA VISITA DE LOS DUENDES RODA: 12:00 HORAS SAN CAYETANO : 17:00 HORAS",
-   "url": "https://turismo.sanjavier.es/event/taller-de-manualidades-navidenas-san-javier/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
-   "title": "Papá Noel desembarca en La Manga | La Manga del Mar Menor",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": "12:00",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "En Puerto Tomás Maestre 🔎 Hinchables, globoflexia, chocolate y bollo..",
-   "url": "https://turismo.sanjavier.es/event/papa-noel-desembarca-en-la-manga-la-manga-del-mar-menor/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
-   "title": "El día que Jesús no quería nacer de diciembre | San Javier",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": "20:00",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "En el Teatro de Invierno a cargo del Grupo de Teatro Auditorium.",
-   "url": "https://turismo.sanjavier.es/event/el-dia-que-jesus-no-queria-nacer-de-diciembre-san-javier/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
    "title": "Visita guiada gratuita en Santiago de la Ribera (Inglés)",
    "start": "2026-12-20",
    "end": "2026-12-20",
