@@ -45,20 +45,6 @@
   {
    "town": "Los Alcázares",
    "title": "Animación de Papá Noel y talleres infantiles",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "time": "17:00",
-   "place": "Plaza Miguel de Cervantes (Los Narejos)",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "De 17:00 a 19:00.",
-   "url": "https://losalcazares.es/wp-content/uploads/2026/11/ALCAZARES-NAVIDAD-2026-2609FR044_web.pdf",
-   "source": "Ayuntamiento de Los Alcázares, Programa Navidad 2026 (PDF)"
-  },
-  {
-   "town": "Los Alcázares",
-   "title": "Animación de Papá Noel y talleres infantiles",
    "start": "2026-12-22",
    "end": "2026-12-22",
    "time": "17:00",
@@ -552,20 +538,6 @@
    "start": "2026-12-20",
    "end": "2026-12-22",
    "time": "17:30",
-   "place": "Plaza de la Constitución",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "",
-   "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
-   "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
-  },
-  {
-   "town": "San Pedro del Pinatar",
-   "title": "Canta-baila «La Navidad de El Grinch»",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "time": "18:00",
    "place": "Plaza de la Constitución",
    "price": "",
    "free": null,
@@ -1091,20 +1063,6 @@
    "desc": "Entradas en sanjavier.sacatuentrada.es.",
    "url": "https://www.lineaverdesanjavier.es/lv/comunicaciones.asp?comunicacion=665745&page=1",
    "source": "Línea Verde, Ayuntamiento de San Javier (17/11/2026)"
-  },
-  {
-   "town": "Torrevieja",
-   "title": "Gala Unity Dance Studio",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "time": "19:00",
-   "place": "Teatro Municipal de Torrevieja",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "Dos pases: 19:00 y 21:00. Entradas en culturatorrevieja.com y taquilla del Teatro Municipal.",
-   "url": "https://culturatorrevieja.com/programacion/",
-   "source": "Cultura Torrevieja, portal oficial municipal (culturatorrevieja.com)"
   },
   {
    "town": "Torrevieja",

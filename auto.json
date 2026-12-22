@@ -2,20 +2,6 @@
  "items": [
   {
    "town": "San Javier",
-   "title": "Tuba Noël | San Javier",
-   "start": "2026-12-21",
-   "end": "2026-12-21",
-   "time": "19:00",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "En el Parque Almansa, un encuentro regional de tuba y bombardino de la Región de Murcia.",
-   "url": "https://turismo.sanjavier.es/event/tuba-noel-san-javier/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
    "title": "Navidad en Santiago de la Ribera",
    "start": "2026-12-22",
    "end": "2026-12-22",
@@ -586,6 +572,20 @@
    "family": false,
    "desc": "5ª tirada 3D Indoor Agarco San Javier El próximo 17 de enero de 2027 Polideportivo de San Javier Más Información",
    "url": "https://deportes.sanjavier.es/eventos/tiro-con-arco-5a-tirada-3d-indoor-agarco/",
+   "source": "San Javier Deportes (agenda oficial)"
+  },
+  {
+   "town": "San Javier",
+   "title": "Dxt Escolar. Final Municipal de Cross Escolar",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "time": "",
+   "place": "",
+   "price": "",
+   "free": null,
+   "family": false,
+   "desc": "Cross Escolares La Final de Cross Escolar será el próximo 22 de enero de 2027 en Santiago de la Ribera Más Información",
+   "url": "https://deportes.sanjavier.es/eventos/dxt-escolar-cross-escolares/",
    "source": "San Javier Deportes (agenda oficial)"
   },
   {
