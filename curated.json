@@ -44,20 +44,6 @@
   },
   {
    "town": "Los Alcázares",
-   "title": "Animación de Papá Noel y talleres infantiles",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "time": "17:00",
-   "place": "Plaza de la Feria",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "De 17:00 a 19:00.",
-   "url": "https://losalcazares.es/wp-content/uploads/2026/11/ALCAZARES-NAVIDAD-2026-2609FR044_web.pdf",
-   "source": "Ayuntamiento de Los Alcázares, Programa Navidad 2026 (PDF)"
-  },
-  {
-   "town": "Los Alcázares",
    "title": "Mañana Buena con musical infantil",
    "start": "2026-12-24",
    "end": "2026-12-24",
@@ -520,20 +506,6 @@
   },
   {
    "town": "San Pedro del Pinatar",
-   "title": "Cabalgata «Fantasía de Navidad» con Papá Noel",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "time": "19:00",
-   "place": "Salida del Parque Lázaro Escudero hasta el Casino Cultural",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Con Verónica Nicolás, Ballet Kebanna, Guerreras KPOP, Sonic, Bola de Drac, Transformers y más.",
-   "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
-   "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
-  },
-  {
-   "town": "San Pedro del Pinatar",
    "title": "Belén viviente (27 dic, 3 ene: 10:30-13:30 y 16:00-19:00; 28-30 dic: 16:00-19:00)",
    "start": "2026-12-27",
    "end": "2027-01-03",
@@ -699,20 +671,6 @@
    "desc": "Después, recibimiento de SSMM con el Grupo Russingers.",
    "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
    "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
-  },
-  {
-   "town": "Torre Pacheco",
-   "title": "«Ilusiones mágicas en Navidad», de AbelMagia (magia familiar)",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "time": "",
-   "place": "Centro Cultural Sebastián Escudero, Roldán",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Hora y precio no indicados en la fuente. Consultar al Ayuntamiento de Torre Pacheco. Dato de prensa, aún no publicado por el Ayuntamiento ni por el circuito oficial.",
-   "url": "https://cartagenadiario.es/circuito-profesional-murmurarte-diciembre-37-espectaculos-22-municipios-region-murcia/",
-   "source": "Prensa regional (cartagenadiario.es). Pendiente de confirmar en fuente oficial"
   },
   {
    "town": "Pilar de la Horadada",
@@ -1215,20 +1173,6 @@
    "free": null,
    "family": true,
    "desc": "De 11:00 a 14:00 y de 15:00 a 19:00.",
-   "url": "https://navidadmurcia.es/",
-   "source": "Ayuntamiento de Murcia, portal oficial Navidad 2026 (navidadmurcia.es)"
-  },
-  {
-   "town": "Murcia",
-   "title": "Gran desfile de Papá Noel",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "time": "",
-   "place": "Centro de Murcia (de C/ Proclamación a C/ Santa Clara, trasera del Teatro Romea)",
-   "price": "",
-   "free": true,
-   "family": true,
-   "desc": "Itinerario: Proclamación, Alameda de Colón, Puente Viejo, Glorieta de España, Plaza del Cardenal Belluga, Plaza de los Apóstoles, Plaza Santo Domingo y Santa Clara. Hora no indicada en la fuente.",
    "url": "https://navidadmurcia.es/",
    "source": "Ayuntamiento de Murcia, portal oficial Navidad 2026 (navidadmurcia.es)"
   },
