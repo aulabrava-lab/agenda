@@ -2,34 +2,6 @@
  "items": [
   {
    "town": "San Javier",
-   "title": "Navidad en Santiago de la Ribera",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "time": "",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "12:00 h | PASACALLES «Los Osos Turrón y Cacao» 12:30 h | ESPECTÁCULO DE MAGIA «Abel el Mago»",
-   "url": "https://turismo.sanjavier.es/event/navidad-en-santiago-de-la-ribera-3/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
-   "title": "Apertura de la Feria | Navidad en Santiago de la Ribera",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "time": "11:00",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "",
-   "url": "https://turismo.sanjavier.es/event/apertura-de-la-feria-navidad-en-santiago-de-la-ribera/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
    "title": "Belén de la Marquesa",
    "start": "2026-12-25",
    "end": "2027-01-06",
