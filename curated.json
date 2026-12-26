@@ -43,20 +43,6 @@
    "source": "Ayuntamiento de Pilar de la Horadada, Línea Verde (27/11/2026)"
   },
   {
-   "town": "Orihuela",
-   "title": "Concierto de Navidad",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "time": "",
-   "place": "Teatro Circo Atanasio Die Marín",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "",
-   "url": "https://www.orihuela.es/orihuela-presenta-su-cartel-de-navidad-y-adelanta-una-programacion-con-actividades-para-todos-los-publicos/",
-   "source": "Ayuntamiento de Orihuela (02/12/2026)"
-  },
-  {
    "town": "Los Alcázares",
    "title": "Navidadlandia 2026",
    "start": "2026-12-26",
@@ -1245,20 +1231,6 @@
    "desc": "Fechas: 12, 13, 27, 28, 29 y 30 de diciembre y 3 y 4 de enero. Duración aprox. 1 h 15 min. Información: 968 50 00 93.",
    "url": "https://cultura.cartagena.es/detalle_agenda.asp?id=6888&idPortal=32",
    "source": "Concejalía de Cultura, Ayuntamiento de Cartagena"
-  },
-  {
-   "town": "Murcia",
-   "title": "Navilandia: Cantajuegos Disney",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "time": "19:00",
-   "place": "Recinto Ferial La Fica",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Actuación en Navilandia, parque de atracciones navideño de Murcia. Precio no indicado en la fuente.",
-   "url": "https://navidadmurcia.es/",
-   "source": "Ayuntamiento de Murcia, portal oficial Navidad 2026 (navidadmurcia.es)"
   },
   {
    "town": "Murcia",

@@ -2,34 +2,6 @@
  "items": [
   {
    "town": "San Javier",
-   "title": "Belén de la Marquesa",
-   "start": "2026-12-25",
-   "end": "2027-01-06",
-   "time": "10:00",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "En el Ayuntamiento de San Javier. De lunes a domingo, de 10:00 a 14:00 h y de 17:00 a 21:00 h.",
-   "url": "https://turismo.sanjavier.es/event/belen-de-la-marquesa/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
-   "title": "Zoot Suiters en concierto | San Javier",
-   "start": "2026-12-25",
-   "end": "2026-12-25",
-   "time": "18:30",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "En Plaza de España.",
-   "url": "https://turismo.sanjavier.es/event/zoot-suiters-en-concierto-san-javier/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
    "title": "Navidad en Santiago de la Ribera",
    "start": "2026-12-26",
    "end": "2026-12-26",
