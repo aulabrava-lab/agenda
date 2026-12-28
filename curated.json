@@ -57,20 +57,6 @@
    "source": "Ayuntamiento de Los Alcázares, Programa Navidad 2026 (PDF)"
   },
   {
-   "town": "Los Alcázares",
-   "title": "Cuentacuentos",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "12:00",
-   "place": "Plaza Manuel Floreal Menárguez",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "",
-   "url": "https://losalcazares.es/wp-content/uploads/2026/11/ALCAZARES-NAVIDAD-2026-2609FR044_web.pdf",
-   "source": "Ayuntamiento de Los Alcázares, Programa Navidad 2026 (PDF)"
-  },
-  {
    "town": "San Javier",
    "title": "Escuela de tenis: inscripción abierta al III Torneo de Navidad (sub-10, sub-12, sub-15)",
    "start": "2026-12-28",
@@ -321,20 +307,6 @@
    "desc": "",
    "url": "https://losalcazares.es/wp-content/uploads/2026/11/ALCAZARES-NAVIDAD-2026-2609FR044_web.pdf",
    "source": "Ayuntamiento de Los Alcázares, Programa Navidad 2026 (PDF)"
-  },
-  {
-   "town": "San Javier",
-   "title": "Concurso de parchís",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "11:00",
-   "place": "C.D.S.C.M. Fernández Tudela, Paseo Atalayón s/n, Santiago de la Ribera",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "",
-   "url": "https://ejercitodelaireydelespacio.defensa.gob.es/EA/cdscfernandeztudela/.galleries/pdf/LIBRO-NAVIDAD-26.pdf",
-   "source": "Programa de Actividades y eventos Navidad 2026-27, C.D.S.C.M. Fernández Tudela (Ejército del Aire y del Espacio)"
   },
   {
    "town": "San Javier",
@@ -814,20 +786,6 @@
   },
   {
    "town": "San Javier",
-   "title": "«Los Tres Cerditos. El Musical»",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "17:30",
-   "place": "Teatro de Invierno (Parque Almansa)",
-   "price": "12 €",
-   "free": false,
-   "family": true,
-   "desc": "Entradas en sanjavier.sacatuentrada.es.",
-   "url": "https://www.lineaverdesanjavier.es/lv/comunicaciones.asp?comunicacion=665745&page=1",
-   "source": "Línea Verde, Ayuntamiento de San Javier (17/11/2026)"
-  },
-  {
-   "town": "San Javier",
    "title": "«Timón y Pumba. El Musical»",
    "start": "2027-01-02",
    "end": "2027-01-02",
@@ -853,20 +811,6 @@
    "desc": "Entradas en sanjavier.sacatuentrada.es.",
    "url": "https://www.lineaverdesanjavier.es/lv/comunicaciones.asp?comunicacion=665745&page=1",
    "source": "Línea Verde, Ayuntamiento de San Javier (17/11/2026)"
-  },
-  {
-   "town": "Torrevieja",
-   "title": "Tributo a The Beatles, Queen, ABBA… y otros grandes del Pop",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "19:30",
-   "place": "Auditorio Internacional de Torrevieja",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "Entradas en culturatorrevieja.com y taquilla del Teatro Municipal.",
-   "url": "https://culturatorrevieja.com/programacion/",
-   "source": "Cultura Torrevieja, portal oficial municipal (culturatorrevieja.com)"
   },
   {
    "town": "Torrevieja",
@@ -1133,20 +1077,6 @@
    "desc": "Fechas: 12, 13, 27, 28, 29 y 30 de diciembre y 3 y 4 de enero. Duración aprox. 1 h 15 min. Información: 968 50 00 93.",
    "url": "https://cultura.cartagena.es/detalle_agenda.asp?id=6888&idPortal=32",
    "source": "Concejalía de Cultura, Ayuntamiento de Cartagena"
-  },
-  {
-   "town": "Murcia",
-   "title": "Navilandia: Pasacalles Miraculous",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "time": "19:00",
-   "place": "Recinto Ferial La Fica",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Actuación en Navilandia, parque de atracciones navideño de Murcia. Precio no indicado en la fuente.",
-   "url": "https://navidadmurcia.es/",
-   "source": "Ayuntamiento de Murcia, portal oficial Navidad 2026 (navidadmurcia.es)"
   },
   {
    "town": "Murcia",
