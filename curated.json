@@ -422,34 +422,6 @@
   },
   {
    "town": "San Pedro del Pinatar",
-   "title": "Cuentacuentos de Navidad con personajes Disney",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "time": "12:00",
-   "place": "Playa Villananitos",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "La fecha (lunes 28) se deduce del orden del programa; la página no muestra el encabezado.",
-   "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
-   "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
-  },
-  {
-   "town": "San Pedro del Pinatar",
-   "title": "Canta-juegos «Scooby-Doo»",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "time": "18:00",
-   "place": "Plaza de la Constitución",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "La fecha (lunes 28) se deduce del orden del programa.",
-   "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
-   "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
-  },
-  {
-   "town": "San Pedro del Pinatar",
    "title": "Canta-baila «Pokémon»",
    "start": "2026-12-29",
    "end": "2026-12-29",
@@ -814,20 +786,6 @@
   },
   {
    "town": "Torrevieja",
-   "title": "Mocedades & Los Panchos (60 aniversario)",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "time": "20:30",
-   "place": "Auditorio Internacional de Torrevieja",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "Entradas en culturatorrevieja.com y taquilla del Teatro Municipal.",
-   "url": "https://culturatorrevieja.com/programacion/",
-   "source": "Cultura Torrevieja, portal oficial municipal (culturatorrevieja.com)"
-  },
-  {
-   "town": "Torrevieja",
    "title": "OST: 17.º Concierto de Año Nuevo – Reyes",
    "start": "2027-01-06",
    "end": "2027-01-06",
@@ -1077,20 +1035,6 @@
    "desc": "Fechas: 12, 13, 27, 28, 29 y 30 de diciembre y 3 y 4 de enero. Duración aprox. 1 h 15 min. Información: 968 50 00 93.",
    "url": "https://cultura.cartagena.es/detalle_agenda.asp?id=6888&idPortal=32",
    "source": "Concejalía de Cultura, Ayuntamiento de Cartagena"
-  },
-  {
-   "town": "Murcia",
-   "title": "Navilandia: Pokémon",
-   "start": "2026-12-28",
-   "end": "2026-12-28",
-   "time": "19:00",
-   "place": "Recinto Ferial La Fica",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Actuación en Navilandia, parque de atracciones navideño de Murcia. Precio no indicado en la fuente.",
-   "url": "https://navidadmurcia.es/",
-   "source": "Ayuntamiento de Murcia, portal oficial Navidad 2026 (navidadmurcia.es)"
   },
   {
    "town": "Murcia",
