@@ -422,20 +422,6 @@
   },
   {
    "town": "San Pedro del Pinatar",
-   "title": "Canta-baila «Pokémon»",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "time": "18:00",
-   "place": "Plaza de la Constitución",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "",
-   "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
-   "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
-  },
-  {
-   "town": "San Pedro del Pinatar",
    "title": "Canta-juegos «El Circo»",
    "start": "2026-12-30",
    "end": "2026-12-30",
@@ -1005,20 +991,6 @@
    "free": null,
    "family": true,
    "desc": "Para niños de 6 a 12 años (28-30 dic y 4-5 ene) y adolescentes de 13 a 15 (28-30 dic), con autobús desde la Glorieta. Plazas: 25. Inscripción desde el 20 dic, 968 212 518.",
-   "url": "https://navidadmurcia.es/",
-   "source": "Ayuntamiento de Murcia, portal oficial Navidad 2026 (navidadmurcia.es)"
-  },
-  {
-   "town": "Murcia",
-   "title": "Visita guiada «Belenes en Navidad»",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "time": "",
-   "place": "Punto de encuentro: Museo de Santa Clara",
-   "price": "",
-   "free": true,
-   "family": false,
-   "desc": "Recorrido de 2-2:30 h por los belenes más representativos (Hermanas Clarisas, Belén Municipal, Peña La Pava). Inscripción gratuita en turismodemurcia.es.",
    "url": "https://navidadmurcia.es/",
    "source": "Ayuntamiento de Murcia, portal oficial Navidad 2026 (navidadmurcia.es)"
   },
