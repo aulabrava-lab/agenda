@@ -72,20 +72,6 @@
   },
   {
    "town": "Orihuela",
-   "title": "Taller infantil «Decora tu Navidad»",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "time": "",
-   "place": "Biblioteca Municipal María Moliner",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "",
-   "url": "https://www.orihuela.es/orihuela-presenta-su-cartel-de-navidad-y-adelanta-una-programacion-con-actividades-para-todos-los-publicos/",
-   "source": "Ayuntamiento de Orihuela (02/12/2026)"
-  },
-  {
-   "town": "Orihuela",
    "title": "Nochevieja infantil",
    "start": "2026-12-31",
    "end": "2026-12-31",
@@ -417,20 +403,6 @@
    "free": null,
    "family": true,
    "desc": "Organiza Parroquia de San Pedro Apóstol.",
-   "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
-   "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
-  },
-  {
-   "town": "San Pedro del Pinatar",
-   "title": "Canta-juegos «El Circo»",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "time": "18:00",
-   "place": "Plaza de la Constitución",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "",
    "url": "https://www.sanpedrodelpinatar.es/vuelve-el-pueblo-de-la-navidad-con-mas-de-50-actividades-en-san-pedro-del-pinatar/",
    "source": "Ayuntamiento de San Pedro del Pinatar, programa oficial «El Pueblo de la Navidad» 2026-2027 (PDF, 8 págs.)"
   },
@@ -1007,20 +979,6 @@
    "desc": "Fechas: 12, 13, 27, 28, 29 y 30 de diciembre y 3 y 4 de enero. Duración aprox. 1 h 15 min. Información: 968 50 00 93.",
    "url": "https://cultura.cartagena.es/detalle_agenda.asp?id=6888&idPortal=32",
    "source": "Concejalía de Cultura, Ayuntamiento de Cartagena"
-  },
-  {
-   "town": "Murcia",
-   "title": "Navilandia: Fiesta de las Princesas",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "time": "19:00",
-   "place": "Recinto Ferial La Fica",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Actuación en Navilandia, parque de atracciones navideño de Murcia. Precio no indicado en la fuente.",
-   "url": "https://navidadmurcia.es/",
-   "source": "Ayuntamiento de Murcia, portal oficial Navidad 2026 (navidadmurcia.es)"
   },
   {
    "town": "Murcia",
