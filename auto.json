@@ -2,34 +2,6 @@
  "items": [
   {
    "town": "San Javier",
-   "title": "Navidad en Santiago de la Ribera",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "12:00 h | NOCHEVIEJA INFANTIL. Con Judith",
-   "url": "https://turismo.sanjavier.es/event/navidad-en-santiago-de-la-ribera-9/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
-   "title": "Preúvas, especial Nochevieja infantil | La Manga del Mar Menor",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "time": "",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": true,
-   "desc": "Desde las 11:30 horas en Castillos de Mar, km 5 🔎 DJ Santi Show, animación, campanadas y golosinas.",
-   "url": "https://turismo.sanjavier.es/event/preuvas-especial-nochevieja-infantil-la-manga-del-mar-menor/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
    "title": "Baño en el Mar Menor | La Manga del Mar Menor",
    "start": "2027-01-01",
    "end": "2027-01-01",
