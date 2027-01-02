@@ -1,16 +1,16 @@
 {
  "curated_checked": "2026-12-06T09:00+01:00",
- "auto_updated": "2027-01-01T14:54+01:00",
+ "auto_updated": "2027-01-02T11:37+01:00",
  "feeds": [
   {
    "source": "Turismo San Javier (agenda oficial)",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "source": "San Javier Deportes (agenda oficial)",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "Expecting value: line 1 column 1 (char 0)"
   }
  ]
 }

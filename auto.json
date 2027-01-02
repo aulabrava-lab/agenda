@@ -2,34 +2,6 @@
  "items": [
   {
    "town": "San Javier",
-   "title": "Baño en el Mar Menor | La Manga del Mar Menor",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "time": "",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "Desde las 12:00 h en la Playa Mar Menor (Polideportivo, km 12) 🔎DJ Juanjo Tragaluz, indumentaria navideña y chocolate con bollos",
-   "url": "https://turismo.sanjavier.es/event/bano-en-el-mar-menor-la-manga-del-mar-menor/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
-   "title": "Russingers Choir en concierto | San Javier",
-   "start": "2027-01-01",
-   "end": "2027-01-01",
-   "time": "18:30",
-   "place": "",
-   "price": "",
-   "free": null,
-   "family": false,
-   "desc": "En Plaza de España.",
-   "url": "https://turismo.sanjavier.es/event/russingers-choir-en-concierto-san-javier/",
-   "source": "Turismo San Javier (agenda oficial)"
-  },
-  {
-   "town": "San Javier",
    "title": "Navidad en Santiago de la Ribera",
    "start": "2027-01-02",
    "end": "2027-01-02",
